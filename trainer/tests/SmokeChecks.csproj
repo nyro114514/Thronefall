@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../launcher/UserDataFiles.cs" Link="UserDataFiles.cs" />
+    <Compile Include="../src/FeatureStateController.cs" Link="FeatureStateController.cs" />
+    <Compile Include="../src/NumberRules.cs" Link="NumberRules.cs" />
+    <Compile Include="../src/TrainerPaths.cs" Link="TrainerPaths.cs" />
+    <Compile Include="../src/TrainerConfig.cs" Link="TrainerConfig.cs" />
+    <Compile Include="../src/MenuHotkeyRules.cs" Link="MenuHotkeyRules.cs" />
+    <Compile Include="../src/Compatibility.cs" Link="Compatibility.cs" />
+    <Compile Include="../src/Features/Persistence.cs" Link="Persistence.cs" />
+    <Compile Include="../src/Features/NetworkRole.cs" Link="NetworkRole.cs" />
+    <Compile Include="../src/Features/TargetGuard.cs" Link="TargetGuard.cs" />
+    <Compile Include="../launcher/NativeMethods.cs" Link="NativeMethods.cs" />
+    <Compile Include="../launcher/PeExports.cs" Link="PeExports.cs" />
+    <Compile Include="../launcher/RemoteCall.cs" Link="RemoteCall.cs" />
+    <Compile Include="../launcher/Session.cs" Link="Session.cs" />
+  </ItemGroup>
+</Project>

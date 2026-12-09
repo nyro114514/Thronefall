@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+trainer/artifacts/
+.work/
+.cache/
+verification/
+*.exe
+/*.zip
+
+# 本地开发过程文档，不进入公开仓库；二次开发只保留根目录维护文档。
+/trainer/PLAN.md
+/trainer/PROGRESS.md
+/trainer/AI-ENTRY.md

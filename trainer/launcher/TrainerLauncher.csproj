@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>Thronefall.Trainer.Launcher</AssemblyName>
+    <Version>0.4.0</Version>
+    <ApplicationIcon Condition="'$(GameIcon)' != ''">$(GameIcon)</ApplicationIcon>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <PayloadZip Condition="'$(PayloadZip)' == ''">..\artifacts\launcher\payload.zip</PayloadZip>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../tests/UserDataChecks.cs" Link="UserDataChecks.cs" />
+    <Compile Include="../src/TrainerPaths.cs" Link="TrainerPaths.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="$(PayloadZip)" LogicalName="payload.zip" Condition="Exists('$(PayloadZip)')" />
+  </ItemGroup>
+  <Target Name="RequirePayload" BeforeTargets="BeforeBuild" Condition="!Exists('$(PayloadZip)')">
+    <Error Text="缺少 payload.zip；请先运行 scripts/Build.ps1 -Launcher。" />
+  </Target>
+</Project>

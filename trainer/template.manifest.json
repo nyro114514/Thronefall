@@ -1,0 +1,270 @@
+{
+  "contractVersion": 2,
+  "variant": "injector",
+  "fixed": [
+    {
+      "path": "src/Compatibility.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/Features/FeatureControls.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/Features/FeaturePatch.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/Features/FeatureTemplate.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/Features/HarmonyCompat.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/Features/HostFeature.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/Features/ITrainerFeature.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/Features/LocalFeature.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/Features/NetworkRole.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/Features/Persistence.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/Features/RoleOverride.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/Features/TargetGuard.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/Features/TrainerFeature.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/LauncherSession.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/MenuAppearance.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/MenuHotkeyRules.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/MenuNumbers.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/NumberRules.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/Trainer.csproj",
+      "sha256": null
+    },
+    {
+      "path": "src/TrainerBehaviour.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/TrainerBootstrap.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/TrainerConfig.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/TrainerLog.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/TrainerMenu.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/TrainerPaths.cs",
+      "sha256": null
+    },
+    {
+      "path": "launcher/GameLocator.cs",
+      "sha256": null
+    },
+    {
+      "path": "launcher/MainForm.cs",
+      "sha256": null
+    },
+    {
+      "path": "launcher/MonoBridge.cs",
+      "sha256": null
+    },
+    {
+      "path": "launcher/NativeMethods.cs",
+      "sha256": null
+    },
+    {
+      "path": "launcher/Payload.cs",
+      "sha256": null
+    },
+    {
+      "path": "launcher/PeExports.cs",
+      "sha256": null
+    },
+    {
+      "path": "launcher/Program.cs",
+      "sha256": null
+    },
+    {
+      "path": "launcher/RemoteCall.cs",
+      "sha256": null
+    },
+    {
+      "path": "launcher/Session.cs",
+      "sha256": null
+    },
+    {
+      "path": "launcher/TrainerLauncher.csproj",
+      "sha256": null
+    },
+    {
+      "path": "scripts/Build.ps1",
+      "sha256": null
+    },
+    {
+      "path": "scripts/Dump-GameApi.ps1",
+      "sha256": null
+    },
+    {
+      "path": "scripts/Export-GameIcon.ps1",
+      "sha256": null
+    },
+    {
+      "path": "scripts/Prepare-Game.ps1",
+      "sha256": null
+    },
+    {
+      "path": "scripts/Verify-Profile.ps1",
+      "sha256": null
+    },
+    {
+      "path": "tools/ApiDump/ApiDump.csproj",
+      "sha256": null
+    },
+    {
+      "path": "tools/ApiDump/Program.cs",
+      "sha256": null
+    },
+    {
+      "path": "tools/GameIcon.cs",
+      "sha256": null
+    },
+    {
+      "path": "tests/Program.cs",
+      "sha256": null
+    },
+    {
+      "path": "tests/SmokeChecks.csproj",
+      "sha256": null
+    },
+    {
+      "path": "tests/NumberChecks.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/GameMembers.cs",
+      "sha256": null
+    },
+    {
+      "path": "launcher/UserDataFiles.cs",
+      "sha256": null
+    },
+    {
+      "path": "launcher/DataFilesForm.cs",
+      "sha256": null
+    },
+    {
+      "path": "tests/UserDataChecks.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/FeatureStateController.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/FeatureStates.cs",
+      "sha256": null
+    },
+    {
+      "path": "src/Features/PresentationFeature.cs",
+      "sha256": null
+    },
+    {
+      "path": "tests/FeatureStateChecks.cs",
+      "sha256": null
+    }
+  ],
+  "fillIn": [
+    {
+      "path": "src/Game/GameProfile.cs",
+      "required": [
+        "AssemblyHashes",
+        "MainThreadAnchor",
+        "CreateFeatures"
+      ]
+    },
+    {
+      "path": "src/Game/GameAdapter.cs",
+      "required": [
+        "Role",
+        "LocalPlayer",
+        "IsLocalPlayer",
+        "IsOtherPlayer",
+        "IsLocalUsable",
+        "IsHost",
+        "IsServer",
+        "MainThreadAnchor",
+        "InstallInputProtection"
+      ]
+    }
+  ],
+  "featureRoots": {
+    "local": "src/Game/Local",
+    "host": "src/Game/Host",
+    "presentation": "src/Game/Presentation"
+  },
+  "commands": {
+    "dump": "./scripts/Dump-GameApi.ps1 -GameDir '<游戏目录>'",
+    "verify": "./scripts/Verify-Profile.ps1",
+    "build": "./scripts/Build.ps1 -GameDir '<游戏目录>' -Dotnet '<dotnet>' -Launcher"
+  },
+  "rules": [
+    "AI-01",
+    "AI-02",
+    "AI-03",
+    "AI-04",
+    "AI-05",
+    "AI-06",
+    "MP-01",
+    "MP-02",
+    "MP-03",
+    "MP-04",
+    "MP-05"
+  ],
+  "templateVersion": "0.4.0"
+}
